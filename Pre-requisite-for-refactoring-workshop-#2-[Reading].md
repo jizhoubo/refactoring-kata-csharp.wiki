@@ -6,3 +6,8 @@
 
 ## Chapter 7: Error Handling
 * Error handling shouldn't obscures logic
+* Mostly, for try-catch-finally statement, try block is like "transaction", catch block is like "rollback the change" to leave the program in a consistent state
+
+* [Doubt] will throwing exception makes function unpure?
+* Provide context with exceptions about why the operation failed and type of failure
+* Use SPECIAL CASE object or Exception to handle null
