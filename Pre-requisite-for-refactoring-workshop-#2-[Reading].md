@@ -1,4 +1,7 @@
 # Clean Code
+## Chapter 5: Formatting
+* Dependent functions should be vertically close, put caller above callee for better view
+
 ## Chapter 6: Objects and Data Structures
 * The Law of Demeter: module should not know about the innards of the objects it manipulates
 * Tell an object to do something, instead of asking it about its internals
