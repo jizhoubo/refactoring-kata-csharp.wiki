@@ -14,3 +14,10 @@
 * [Doubt] will throwing exception makes function unpure?
 * Provide context with exceptions about why the operation failed and type of failure
 * Use SPECIAL CASE object or Exception to handle null
+
+
+# Practical Object Oriented Design in Ruby
+## Chapter 2: Designing Classes with a Single Responsibility
+* Code should clearly show the consequences of change
+* Making class has single responsibility makes it easier for reuse
+* Hide instance variables and data strucutres inside class, caller shouldn't have knowledge about them
